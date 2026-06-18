@@ -4,3 +4,4 @@ Binance Futures Trading Bot is an open-source release for binance futures tradin
 
 ## Download
 
+| Platform | Archive | Link |
