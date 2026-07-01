@@ -9,3 +9,4 @@ Binance Futures Trading Bot is an open-source release for binance futures tradin
 | Windows | zip | [Download](../../releases/latest/download/binance-futures-win-x64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/binance-futures-macos-universal.zip) |
 | Linux | tar.gz | [Download](../../releases/latest/download/binance-futures-linux-x86_64.tar.gz) |
+
