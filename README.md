@@ -14,3 +14,4 @@ Reports preserve consistent field names across runs for straightforward comparis
 
 ## What's New
 
+This release improves order planning, grid configuration checks, and deterministic report output for local strategy review.
