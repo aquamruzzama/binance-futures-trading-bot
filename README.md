@@ -17,3 +17,5 @@ Reports preserve consistent field names across runs for straightforward comparis
 This release improves order planning, grid configuration checks, and deterministic report output for local strategy review.
 
 <img src="screenshots/binance-futures-windows-102a96.jpg" width="760" alt="binance-futures Windows">
+
+<details><summary>More screenshots</summary>
