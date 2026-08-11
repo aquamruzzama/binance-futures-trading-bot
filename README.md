@@ -19,3 +19,4 @@ This release improves order planning, grid configuration checks, and determinist
 <img src="screenshots/binance-futures-windows-102a96.jpg" width="760" alt="binance-futures Windows">
 
 <details><summary>More screenshots</summary>
+
