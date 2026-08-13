@@ -20,3 +20,4 @@ This release improves order planning, grid configuration checks, and determinist
 
 <details><summary>More screenshots</summary>
 
+<img src="screenshots/binance-futures-linux-ed0405.jpg" width="720" alt="binance-futures Linux">
