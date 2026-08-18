@@ -23,3 +23,5 @@ This release improves order planning, grid configuration checks, and determinist
 <img src="screenshots/binance-futures-linux-ed0405.jpg" width="720" alt="binance-futures Linux">
 
 <img src="screenshots/binance-futures-macos-c50da6.webp" width="530" alt="binance-futures macOS">
+
+</details>
