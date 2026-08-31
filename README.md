@@ -26,3 +26,4 @@ This release improves order planning, grid configuration checks, and determinist
 
 </details>
 
+Review every planned action against current conditions before connecting a live adapter.
