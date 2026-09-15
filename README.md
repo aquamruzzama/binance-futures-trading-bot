@@ -29,3 +29,5 @@ This release improves order planning, grid configuration checks, and determinist
 Review every planned action against current conditions before connecting a live adapter.
 
 ## Output
+
+Configure futures or grid parameters, validate the strategy file, and run a local plan or offline-safe evaluation before any API-backed step.
