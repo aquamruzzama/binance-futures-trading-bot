@@ -33,3 +33,4 @@ Review every planned action against current conditions before connecting a live 
 Configure futures or grid parameters, validate the strategy file, and run a local plan or offline-safe evaluation before any API-backed step.
 
 Reports include planned orders, grid levels, position limits, and validation diagnostics in table or JSON form.
+
