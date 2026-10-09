@@ -34,3 +34,4 @@ Configure futures or grid parameters, validate the strategy file, and run a loca
 
 Reports include planned orders, grid levels, position limits, and validation diagnostics in table or JSON form.
 
+![binance-futures result view](screenshots/binance-futures-view1-281f03.jpg)
