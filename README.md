@@ -37,3 +37,4 @@ Reports include planned orders, grid levels, position limits, and validation dia
 ![binance-futures result view](screenshots/binance-futures-view1-281f03.jpg)
 
 Per-step logs capture decisions and timing details for later inspection. Keep input files and output reports together so scenarios are easy to reproduce.
+
