@@ -39,3 +39,4 @@ Reports include planned orders, grid levels, position limits, and validation dia
 Per-step logs capture decisions and timing details for later inspection. Keep input files and output reports together so scenarios are easy to reproduce.
 
 ## Changelog
+
