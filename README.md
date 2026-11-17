@@ -40,3 +40,5 @@ Per-step logs capture decisions and timing details for later inspection. Keep in
 
 ## Changelog
 
+Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHECKSUMS.md](CHECKSUMS.md).
+
