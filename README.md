@@ -42,3 +42,4 @@ Per-step logs capture decisions and timing details for later inspection. Keep in
 
 Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHECKSUMS.md](CHECKSUMS.md).
 
+- Added explicit grid parameter validation and level preview.
