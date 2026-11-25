@@ -44,3 +44,4 @@ Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHE
 
 - Added explicit grid parameter validation and level preview.
 - Improved order plan summaries and risk limit checks.
+- Refreshed platform archives and checksum records.
